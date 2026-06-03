@@ -12,8 +12,6 @@
         android:paddingTop="28dp"
         android:paddingBottom="30dp">
 
-        <!-- LOGO -->
-
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -22,8 +20,6 @@
             android:textStyle="bold"
             android:textSize="16sp"
             android:layout_gravity="center_horizontal" />
-
-        <!-- BADGE -->
 
         <TextView
             android:layout_width="wrap_content"
@@ -37,8 +33,6 @@
             android:layout_marginTop="26dp"
             android:layout_gravity="center_horizontal" />
 
-        <!-- TITLE -->
-
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -48,8 +42,6 @@
             android:textSize="34sp"
             android:layout_marginTop="18dp"
             android:layout_gravity="center_horizontal" />
-
-        <!-- SUBTITLE -->
 
         <TextView
             android:layout_width="260dp"
@@ -62,45 +54,42 @@
             android:layout_marginTop="10dp"
             android:layout_gravity="center_horizontal" />
 
-        <!-- FORM -->
-
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
             android:layout_marginTop="34dp">
 
-            <!-- NAMA -->
-
             <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
                 android:text="Nama Lengkap"
                 android:textColor="#111111"
                 android:textSize="13sp"
-                android:textStyle="bold"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content" />
+                android:textStyle="bold" />
 
             <EditText
+                android:id="@+id/edtNamaCreate"
                 android:layout_width="match_parent"
                 android:layout_height="54dp"
                 android:layout_marginTop="8dp"
                 android:background="@drawable/input_bg"
                 android:hint="Masukkan nama lengkap"
+                android:inputType="textPersonName"
                 android:paddingHorizontal="16dp"
                 android:textSize="14sp" />
 
-            <!-- EMAIL -->
-
             <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
                 android:text="Email"
                 android:textColor="#111111"
                 android:textSize="13sp"
                 android:textStyle="bold"
-                android:layout_marginTop="18dp"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content" />
+                android:layout_marginTop="18dp" />
 
             <EditText
+                android:id="@+id/edtEmailCreate"
                 android:layout_width="match_parent"
                 android:layout_height="54dp"
                 android:layout_marginTop="8dp"
@@ -110,18 +99,17 @@
                 android:paddingHorizontal="16dp"
                 android:textSize="14sp" />
 
-            <!-- PASSWORD -->
-
             <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
                 android:text="Kata Sandi"
                 android:textColor="#111111"
                 android:textSize="13sp"
                 android:textStyle="bold"
-                android:layout_marginTop="18dp"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content" />
+                android:layout_marginTop="18dp" />
 
             <EditText
+                android:id="@+id/edtPasswordCreate"
                 android:layout_width="match_parent"
                 android:layout_height="54dp"
                 android:layout_marginTop="8dp"
@@ -131,18 +119,17 @@
                 android:paddingHorizontal="16dp"
                 android:textSize="14sp" />
 
-            <!-- KONFIRMASI -->
-
             <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
                 android:text="Konfirmasi Kata Sandi"
                 android:textColor="#111111"
                 android:textSize="13sp"
                 android:textStyle="bold"
-                android:layout_marginTop="18dp"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content" />
+                android:layout_marginTop="18dp" />
 
             <EditText
+                android:id="@+id/edtConfirmPasswordCreate"
                 android:layout_width="match_parent"
                 android:layout_height="54dp"
                 android:layout_marginTop="8dp"
@@ -151,8 +138,6 @@
                 android:inputType="textPassword"
                 android:paddingHorizontal="16dp"
                 android:textSize="14sp" />
-
-            <!-- BUTTON -->
 
             <androidx.appcompat.widget.AppCompatButton
                 android:id="@+id/btnDaftarCreate"
@@ -166,8 +151,6 @@
                 android:textSize="18sp"
                 android:textStyle="bold" />
 
-            <!-- PEMBATAS -->
-
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -176,8 +159,6 @@
                 android:textSize="13sp"
                 android:gravity="center"
                 android:layout_marginTop="24dp" />
-
-            <!-- GOOGLE -->
 
             <androidx.appcompat.widget.AppCompatButton
                 android:id="@+id/btnGoogleCreate"
@@ -190,8 +171,6 @@
                 android:textColor="#222222"
                 android:textSize="15sp" />
 
-            <!-- TERMS -->
-
             <TextView
                 android:id="@+id/txtTerms"
                 android:layout_width="250dp"
@@ -203,8 +182,6 @@
                 android:lineSpacingExtra="3dp"
                 android:layout_marginTop="24dp"
                 android:layout_gravity="center_horizontal" />
-
-            <!-- LOGIN -->
 
             <TextView
                 android:id="@+id/txtMasukSekarang"
