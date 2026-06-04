@@ -67,6 +67,8 @@ class CreateAccountActivity : AppCompatActivity() {
             apiService.register(registerData).enqueue(object : Callback<Any> {
                 override fun onResponse(call: Call<Any>, response: Response<Any>) {
                     if (response.isSuccessful) {
+                        EditProfileActivity.userName = name
+                        EditProfileActivity.userEmail = email
                         Toast.makeText(this@CreateAccountActivity, "Registrasi Berhasil! Silakan Login.", Toast.LENGTH_LONG).show()
 
                         // Setelah sukses, arahkan user kembali ke halaman Login

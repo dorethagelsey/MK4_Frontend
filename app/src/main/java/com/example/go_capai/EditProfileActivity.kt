@@ -10,9 +10,9 @@ import androidx.appcompat.app.AppCompatActivity
 class EditProfileActivity : AppCompatActivity() {
 
     companion object {
-        var userName = "Bintang Naba"
-        var userEmail = "bintang.naba@example.com"
-        var userPhone = "+62 812 3456 7890"
+        var userName = ""
+        var userEmail = ""
+        var userPhone = ""
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -36,9 +36,9 @@ class EditProfileActivity : AppCompatActivity() {
 
         btnSave.setOnClickListener {
 
-            userName = edtName.text.toString()
-            userEmail = edtEmail.text.toString()
-            userPhone = edtPhone.text.toString()
+            userName = edtName.text.toString().trim()
+            userEmail = edtEmail.text.toString().trim()
+            userPhone = edtPhone.text.toString().trim()
 
             startActivity(Intent(this, ProfileActivity::class.java))
             finish()
